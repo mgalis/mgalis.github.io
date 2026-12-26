@@ -1,1 +1,1 @@
-redirect to bryce jigsaw puzzle
+redirect to scenic jigsaw puzzle
